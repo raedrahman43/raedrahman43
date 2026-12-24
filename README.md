@@ -11,7 +11,7 @@
 <table>
   <tr>
     <td width="64" align="center" valign="middle"><img src="assets/datadog.svg" width="30" alt="Datadog logo" /></td>
-    <td><strong>Incoming Product Manager Intern at Datadog</strong><br>Winter 2027</td>
+    <td><strong>Product Manager Intern at Datadog</strong><br>Winter 2027</td>
   </tr>
   <tr>
     <td width="64" align="center" valign="middle"><img src="assets/waterloo-badge.png" width="44" alt="University of Waterloo logo" /></td>
