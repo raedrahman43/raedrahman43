@@ -68,7 +68,7 @@
     <td width="64" align="center" valign="middle"><img src="assets/i4i-badge.png" width="44" alt="i4i logo" /></td>
     <td>
       <strong>i4i</strong><br>
-      Software Development Engineer in Test Intern
+      Software Engineer Intern
       <p>Identified a <strong>$500K+ operational efficiency gap</strong>.</p>
     </td>
   </tr>
